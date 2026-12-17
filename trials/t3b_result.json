@@ -1,0 +1,29 @@
+{
+ "test": "t3_genanki_proselint",
+ "at": "2026-12-17T11:12:57.060783",
+ "genanki": {
+  "apkg_bytes": 82138,
+  "zip_entries": [
+   "collection.anki2",
+   "media"
+  ],
+  "notes": 70,
+  "cards": 70,
+  "distinct_guid": 70,
+  "guid_from_id": true,
+  "scene_tags": [
+   "portfolio",
+   "remote",
+   "salary",
+   "star",
+   "walkthrough"
+  ]
+ },
+ "proselint": {
+  "exit": 1,
+  "lines": [
+   "/workspace/sidebiz-sites/29-en-interview-phrasebank/trials/out/corpus_en.txt:81:33: dates_times.dates.dash_and_from: When specifying a date range, write 'from X to Y'."
+  ],
+  "count": 1
+ }
+}
