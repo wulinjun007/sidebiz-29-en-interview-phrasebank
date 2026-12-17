@@ -1,0 +1,20 @@
+{
+ "test": "t5_live",
+ "base": "https://wulinjun007.github.io/sidebiz-29-en-interview-phrasebank/",
+ "at": "2026-12-17T03:29:13.619Z",
+ "pass": 36,
+ "fail": 0,
+ "failures": [],
+ "axe": {
+  "初始": [],
+  "选中句型": [],
+  "选中问答": [],
+  "390px": [],
+  "整页滚到仓库": []
+ },
+ "axe_total": 0,
+ "mic_calls": 0,
+ "overflow_390": "无（5 个状态）",
+ "external_requests": 0,
+ "external_sample": []
+}
