@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-17 10:41（上海时间）",
+ "writegood": {
+  "texts": 151,
+  "flags": 30,
+  "byType": {
+   "can weaken meaning": 10,
+   "is a weasel word": 4,
+   "is wordy or unneeded": 4,
+   "may be passive voice": 11,
+   "is a weasel word and can weaken meaning": 1
+  },
+  "real": [
+   "Q11: very small → tight"
+  ],
+  "false_positive_examples": [
+   "Q16: hourly 被当成弱化词",
+   "RM06: is done 被当成被动（口语自然）"
+  ]
+ },
+ "proselint": {
+  "flags": 2,
+  "real": [
+   "Q11 very"
+  ],
+  "false_positive": [
+   "RM01: from 12:00 to 13:30 被当成日期区间"
+  ]
+ },
+ "t1": "26/26 首轮通过",
+ "fuse_vs_core": "本站 16/16，Fuse 15/16（empty state）"
+}
