@@ -1,0 +1,494 @@
+{
+ "test": "t3_top3",
+ "at": "2026-12-17T03:12:56.634Z",
+ "versions": {
+  "fuse": "7.x(npm)",
+  "writegood": "1.x",
+  "papaparse": "5.x"
+ },
+ "search": {
+  "sum": {
+   "core_hit5": 16,
+   "fuse_hit5": 15,
+   "total": 16,
+   "core_avg_n": 1.6,
+   "fuse_avg_n": 3.8
+  },
+  "rows": [
+   {
+    "q": "trade-off",
+    "exp": [
+     "PF06",
+     "Q10"
+    ],
+    "core_top5": [
+     "PF06",
+     "ST09"
+    ],
+    "core_n": 2,
+    "core_hit5": true,
+    "fuse_top5": [
+     "PF06",
+     "Q10"
+    ],
+    "fuse_n": 2,
+    "fuse_hit5": true
+   },
+   {
+    "q": "tradeoff",
+    "exp": [
+     "PF06",
+     "Q10"
+    ],
+    "core_top5": [
+     "PF06",
+     "Q10"
+    ],
+    "core_n": 2,
+    "core_hit5": true,
+    "fuse_top5": [
+     "PF06",
+     "Q10",
+     "SA03",
+     "Q03",
+     "Q05"
+    ],
+    "fuse_n": 5,
+    "fuse_hit5": true
+   },
+   {
+    "q": "timezone",
+    "exp": [
+     "RM01",
+     "Q17"
+    ],
+    "core_top5": [
+     "RM01",
+     "Q17"
+    ],
+    "core_n": 2,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q17",
+     "RM01",
+     "SA07",
+     "RM09",
+     "SA06"
+    ],
+    "fuse_n": 8,
+    "fuse_hit5": true
+   },
+   {
+    "q": "timezne",
+    "exp": [
+     "RM01",
+     "Q17"
+    ],
+    "core_top5": [
+     "RM01",
+     "Q17"
+    ],
+    "core_n": 2,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q17",
+     "RM01",
+     "SA07",
+     "RM09",
+     "Q15"
+    ],
+    "fuse_n": 5,
+    "fuse_hit5": true
+   },
+   {
+    "q": "salary range",
+    "exp": [
+     "SA01",
+     "SA02",
+     "Q13"
+    ],
+    "core_top5": [
+     "Q13"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q13"
+    ],
+    "fuse_n": 1,
+    "fuse_hit5": true
+   },
+   {
+    "q": "undo",
+    "exp": [
+     "WT03",
+     "Q08"
+    ],
+    "core_top5": [
+     "PF06",
+     "WT03",
+     "Q08"
+    ],
+    "core_n": 3,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q08",
+     "Q03",
+     "RM04",
+     "Q15",
+     "Q12"
+    ],
+    "fuse_n": 7,
+    "fuse_hit5": true
+   },
+   {
+    "q": "disagree PM",
+    "exp": [
+     "ST05",
+     "Q05"
+    ],
+    "core_top5": [
+     "Q05"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "ST05",
+     "Q05"
+    ],
+    "fuse_n": 2,
+    "fuse_hit5": true
+   },
+   {
+    "q": "share screen",
+    "exp": [
+     "WT01"
+    ],
+    "core_top5": [
+     "WT01"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "WT01",
+     "Q09",
+     "RM03",
+     "Q06",
+     "Q05"
+    ],
+    "fuse_n": 5,
+    "fuse_hit5": true
+   },
+   {
+    "q": "contract",
+    "exp": [
+     "SA07",
+     "Q16"
+    ],
+    "core_top5": [
+     "SA07",
+     "Q16"
+    ],
+    "core_n": 2,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q16",
+     "SA07",
+     "Q11",
+     "ST05",
+     "Q05"
+    ],
+    "fuse_n": 12,
+    "fuse_hit5": true
+   },
+   {
+    "q": "failure",
+    "exp": [
+     "ST06",
+     "ST10",
+     "Q06"
+    ],
+    "core_top5": [
+     "ST06",
+     "ST10",
+     "Q06"
+    ],
+    "core_n": 3,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q06",
+     "ST10",
+     "ST06"
+    ],
+    "fuse_n": 3,
+    "fuse_hit5": true
+   },
+   {
+    "q": "native speaker",
+    "exp": [
+     "RM08"
+    ],
+    "core_top5": [
+     "RM08"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "RM08"
+    ],
+    "fuse_n": 1,
+    "fuse_hit5": true
+   },
+   {
+    "q": "blocked",
+    "exp": [
+     "RM05"
+    ],
+    "core_top5": [
+     "RM05"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "RM05",
+     "RM02",
+     "Q18"
+    ],
+    "fuse_n": 3,
+    "fuse_hit5": true
+   },
+   {
+    "q": "薪资",
+    "exp": [
+     "SA01",
+     "SA02",
+     "Q13"
+    ],
+    "core_top5": [
+     "Q13"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q13"
+    ],
+    "fuse_n": 1,
+    "fuse_hit5": true
+   },
+   {
+    "q": "异常",
+    "exp": [
+     "WT04"
+    ],
+    "core_top5": [
+     "WT04"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "WT04"
+    ],
+    "fuse_n": 1,
+    "fuse_hit5": true
+   },
+   {
+    "q": "empty state",
+    "exp": [
+     "WT03"
+    ],
+    "core_top5": [
+     "WT03"
+    ],
+    "core_n": 1,
+    "core_hit5": true,
+    "fuse_top5": [
+     "Q08",
+     "Q02"
+    ],
+    "fuse_n": 2,
+    "fuse_hit5": false
+   },
+   {
+    "q": "recording",
+    "exp": [
+     "RM03"
+    ],
+    "core_top5": [
+     "RM03",
+     "Q04"
+    ],
+    "core_n": 2,
+    "core_hit5": true,
+    "fuse_top5": [
+     "RM03",
+     "Q04"
+    ],
+    "fuse_n": 2,
+    "fuse_hit5": true
+   }
+  ]
+ },
+ "writegood": {
+  "texts": 151,
+  "flags": 29,
+  "byType": {
+   "can weaken meaning": 10,
+   "is a weasel word": 4,
+   "is wordy or unneeded": 4,
+   "may be passive voice": 11
+  },
+  "sample": [
+   {
+    "id": "PF02/role",
+    "reason": "\"only\" can weaken meaning",
+    "snip": "only"
+   },
+   {
+    "id": "PF03/pain",
+    "reason": "\"several\" is a weasel word",
+    "snip": "several"
+   },
+   {
+    "id": "PF04",
+    "reason": "\"purchase\" is wordy or unneeded",
+    "snip": "purchase"
+   },
+   {
+    "id": "PF07/finding",
+    "reason": "\"was cut\" may be passive voice",
+    "snip": "was cut"
+   },
+   {
+    "id": "ST08",
+    "reason": "\"it was\" is wordy or unneeded",
+    "snip": "it was"
+   },
+   {
+    "id": "ST08/hard",
+    "reason": "\"it was\" is wordy or unneeded",
+    "snip": "it was"
+   },
+   {
+    "id": "ST10",
+    "reason": "\"only\" can weaken meaning",
+    "snip": "only"
+   },
+   {
+    "id": "WT03/reason",
+    "reason": "\"be reversed\" may be passive voice",
+    "snip": "be reversed"
+   },
+   {
+    "id": "WT04",
+    "reason": "\"things\" can weaken meaning",
+    "snip": "things"
+   },
+   {
+    "id": "WT04/error",
+    "reason": "\"things\" can weaken meaning",
+    "snip": "things"
+   },
+   {
+    "id": "WT07/goal",
+    "reason": "\"was received\" may be passive voice",
+    "snip": "was received"
+   },
+   {
+    "id": "RM02",
+    "reason": "\"are marked\" may be passive voice",
+    "snip": "are marked"
+   },
+   {
+    "id": "RM02/mark",
+    "reason": "\"are marked\" may be passive voice",
+    "snip": "are marked"
+   },
+   {
+    "id": "RM04",
+    "reason": "\"Just\" can weaken meaning",
+    "snip": "Just"
+   },
+   {
+    "id": "RM04/summary",
+    "reason": "\"Just\" can weaken meaning",
+    "snip": "Just"
+   },
+   {
+    "id": "RM06",
+    "reason": "\"is done\" may be passive voice",
+    "snip": "is done"
+   },
+   {
+    "id": "RM06/done",
+    "reason": "\"is done\" may be passive voice",
+    "snip": "is done"
+   },
+   {
+    "id": "RM06/next",
+    "reason": "\"is done\" may be passive voice",
+    "snip": "is done"
+   },
+   {
+    "id": "RM06/risk",
+    "reason": "\"is done\" may be passive voice",
+    "snip": "is done"
+   },
+   {
+    "id": "Q03",
+    "reason": "\"roughly\" can weaken meaning",
+    "snip": "roughly"
+   },
+   {
+    "id": "Q04",
+    "reason": "\"few\" is a weasel word",
+    "snip": "few"
+   },
+   {
+    "id": "Q06",
+    "reason": "\"were cut\" may be passive voice",
+    "snip": "were cut"
+   },
+   {
+    "id": "Q07",
+    "reason": "\"early\" can weaken meaning",
+    "snip": "early"
+   },
+   {
+    "id": "Q07",
+    "reason": "\"is surprised\" may be passive voice",
+    "snip": "is surprised"
+   },
+   {
+    "id": "Q08",
+    "reason": "\"it was\" is wordy or unneeded",
+    "snip": "it was"
+   },
+   {
+    "id": "Q10",
+    "reason": "\"few\" is a weasel word",
+    "snip": "few"
+   },
+   {
+    "id": "Q15",
+    "reason": "\"few\" is a weasel word",
+    "snip": "few"
+   },
+   {
+    "id": "Q16",
+    "reason": "\"hourly\" can weaken meaning",
+    "snip": "hourly"
+   },
+   {
+    "id": "Q19",
+    "reason": "\"early\" can weaken meaning",
+    "snip": "early"
+   }
+  ]
+ },
+ "papaparse": {
+  "rows": 70,
+  "errors": 0,
+  "first": "PF01",
+  "quotes_ok": true
+ }
+}
