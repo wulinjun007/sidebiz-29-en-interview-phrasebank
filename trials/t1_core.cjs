@@ -1,0 +1,25 @@
+// t1：核心纯函数单测
+const C=require("../lib/phrase-core.js");const data=require("../data/corpus.json");const fs=require("fs");
+let pass=0,fail=[];const ok=(c,n)=>{c?pass++:fail.push(n)};
+const errs=C.validateCorpus(data);ok(errs.length===0,"corpus valid: "+errs.join("; "));
+ok(data.items.length===70,"70 items");
+ok(C.render("Hi {a}, {b}",{a:"X"},{slots:{b:["Y"]}})==="Hi X, Y","render default");
+ok(C.render("{a}",{a:"  "},{slots:{a:["d"]}})==="d","blank falls back");
+ok(C.render("{zz}",{},{slots:{}})==="{zz}","unknown slot kept");
+ok(C.slotsOf("{a} {b} {a}").join()==="a,b","slotsOf dedupe");
+const s1=C.search(data.items,"trade-off","all");ok(s1.length>0&&s1[0].tags.includes("tradeoff")||s1.some(x=>/trade-off/.test(x.en)),"search trade-off");
+const s2=C.search(data.items,"timezne","all");ok(s2.some(x=>x.tags.includes("timezone")),"typo timezne");
+const s3=C.search(data.items,"薪资","all");ok(s3.length===0||s3.every(x=>/薪/.test(JSON.stringify(x))),"cjk search");
+const s4=C.search(data.items,"","salary","qa");ok(s4.length===4&&s4.every(x=>x.scene==="salary"&&x.kind==="qa"),"scene+kind filter");
+const s5=C.search(data.items,"undo","all");ok(s5.length>=2,"undo >=2");
+ok(C.search(data.items,"zzqqxx","all").length===0,"no match");
+const d=C.wordDiff("I led the redesign of the shop","I lead the redesign shop");ok(d.parts.filter(p=>p.t==="same").length===4,"diff same 4");ok(Math.abs(d.recall-4/7)<1e-9,"recall");
+ok(C.wordDiff("","abc").recall===0,"empty ref");
+const csv=C.toCSV(data.items.slice(0,3));ok(csv.charCodeAt(0)===0xfeff,"bom");ok(csv.split("\r\n").length===5,"csv rows");
+const q=C.toCSV([{id:"x",scene:"s",kind:"phrase",en:'He said "hi", ok',zh:"z",slots:{}}]);ok(q.includes('"He said ""hi"", ok"'),"csv escape");
+const ak=C.toAnki(data.items);const al=ak.trim().split("\n");ok(al[0]==="#separator:tab","anki header");ok(al.length===74,"anki rows");ok(al.slice(4).every(l=>l.split("\t").length===3),"anki 3 cols");
+ok(!/[<]script/.test(C.toAnki([{id:"x",scene:"s",kind:"phrase",en:"<script>",zh:"z",slots:{}}])),"anki escapes html");
+const bad={scenes:{a:1},items:[{id:"A",scene:"b",kind:"x",en:"{q}",zh:"",slots:{w:["1"]}},{id:"A",scene:"a",kind:"qa",en:"e",zh:"z"}]};ok(C.validateCorpus(bad).length>=6,"validator catches");
+ok(C.pickVoice([{lang:"fr-FR"},{lang:"en-GB",name:"g"},{lang:"en-US",name:"u"}],"en-US").name==="u","voice pref");ok(C.pickVoice([{lang:"zh-CN"}])===null,"no en voice");
+ok(C.near("timezne","timezone")&&!C.near("cat","car"),"near");
+const res={test:"t1_core",at:new Date().toISOString(),pass,fail:fail.length,failures:fail};fs.writeFileSync(__dirname+"/t1_result.json",JSON.stringify(res,null,1));console.log(JSON.stringify(res));
