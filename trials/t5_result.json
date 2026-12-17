@@ -1,0 +1,20 @@
+{
+ "test": "t5_page",
+ "base": "http://127.0.0.1:43805/",
+ "at": "2026-12-17T03:18:21.489Z",
+ "pass": 36,
+ "fail": 0,
+ "failures": [],
+ "axe": {
+  "初始": [],
+  "选中句型": [],
+  "选中问答": [],
+  "390px": [],
+  "整页滚到仓库": []
+ },
+ "axe_total": 0,
+ "mic_calls": 0,
+ "overflow_390": "无（5 个状态）",
+ "external_requests": 0,
+ "external_sample": []
+}
