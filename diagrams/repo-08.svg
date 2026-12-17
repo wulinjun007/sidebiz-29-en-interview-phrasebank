@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="nextapps-de/flexsearch 评分与可移植机制">
+<rect width="640" height="250" fill="#f6f9fc"/>
+<defs><pattern id="st" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="24" fill="#b01f2b"/><rect x="12" width="8" height="24" fill="#1d3a82"/></pattern></defs>
+<rect x="0" y="0" width="640" height="8" fill="url(#st)"/><rect x="0" y="242" width="640" height="8" fill="url(#st)"/>
+<text x="20" y="38" font-family="Courier New,monospace" font-size="13" fill="#b01f2b">No.08 · 源码或文档可见</text>
+<text x="20" y="62" font-family="Courier New,monospace" font-size="19" font-weight="700" fill="#17181c">nextapps-de/flexsearch</text>
+<text x="20" y="82" font-family="Courier New,monospace" font-size="12" fill="#4a5260">commit f7ed963 · 2026-05-29（上海） · ★13822</text>
+<text x="20" y="114" font-size="12" fill="#17181c">业务适配</text><rect x="110" y="104" width="200" height="12" fill="#dfe8f3"/><rect x="110" y="104" width="120" height="12" fill="#1d3a82"/><text x="318" y="114" font-family="Courier New,monospace" font-size="12">24/40</text>
+<text x="20" y="136" font-size="12" fill="#17181c">本地远程协同</text><rect x="110" y="126" width="200" height="12" fill="#dfe8f3"/><rect x="110" y="126" width="173" height="12" fill="#1d3a82"/><text x="318" y="136" font-family="Courier New,monospace" font-size="12">26/30</text>
+<text x="20" y="158" font-size="12" fill="#17181c">运行追踪恢复</text><rect x="110" y="148" width="200" height="12" fill="#dfe8f3"/><rect x="110" y="148" width="120" height="12" fill="#1d3a82"/><text x="318" y="158" font-family="Courier New,monospace" font-size="12">12/20</text>
+<text x="20" y="180" font-size="12" fill="#17181c">维护许可</text><rect x="110" y="170" width="200" height="12" fill="#dfe8f3"/><rect x="110" y="170" width="180" height="12" fill="#1d3a82"/><text x="318" y="180" font-family="Courier New,monospace" font-size="12">9/10</text>
+<circle cx="560" cy="70" r="46" fill="none" stroke="#141414" stroke-width="3"/><circle cx="560" cy="70" r="38" fill="none" stroke="#141414" stroke-width="1"/><text x="560" y="78" text-anchor="middle" font-family="Courier New,monospace" font-size="26" font-weight="700" fill="#141414">71</text><text x="560" y="98" text-anchor="middle" font-size="10" fill="#141414">总分</text>
+<text x="370" y="114" font-size="12" fill="#b01f2b">核心机制</text>
+<text x="370" y="130" font-size="12" fill="#17181c">高性能全文索引，支持中文分词设置</text>
+<text x="370" y="152" font-size="12" fill="#b01f2b">移植到本站</text>
+<text x="370" y="168" font-size="12" fill="#17181c">语料到几千条时的检索备选（见 06 放大</text>
+<text x="370" y="184" font-size="12" fill="#17181c">分析）</text>
+</svg>
